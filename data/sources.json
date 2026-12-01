@@ -166,13 +166,13 @@
     },
     {
       "id": "messianic",
-      "description": "Messianic prophecies (OT verse to NT fulfilment) in OpenBible's TSV layout, written from src/cross-references/messianic/ for this fork",
+      "description": "351 Old Testament prophecies fulfilled in Jesus Christ, in OpenBible's TSV layout, written from src/cross-references/messianic/ for this fork",
       "url": "https://raw.githubusercontent.com/tkernicky/bible-cross-references/main/data/raw/messianic-prophecies.tsv",
       "fileName": "messianic-prophecies.tsv",
-      "sha256": "dcd2c35170ee455dccc45e9409c9782a1f37894e83d5a8c79998b1462b38cc59",
+      "sha256": "32479700bd8aaabb31f0bd31bdce48f3eef384521366b298b8dbdba70b2b9828",
       "retrievedAt": "2026-12-01",
-      "license": "Public domain",
-      "homepage": "https://www.ccel.org/ccel/torrey/ttt"
+      "license": "All rights reserved, used for personal study",
+      "homepage": "https://www.ucg.org/"
     }
   ]
 }

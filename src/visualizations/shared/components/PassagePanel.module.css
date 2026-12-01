@@ -357,11 +357,6 @@
   font-weight: 500;
 }
 
-.about[data-kind='type'] {
-  color: var(--color-text-muted);
-  font-style: italic;
-}
-
 /* Verses in full: a cut-off verse loses the context that makes the link make sense. */
 .snippet {
   overflow-wrap: break-word;

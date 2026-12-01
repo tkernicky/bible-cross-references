@@ -40,9 +40,9 @@ function LinkSourceChoice() {
           ? 'Shared Greek: the “votes” are a strength score, longer and rarer shared wording ' +
             'scoring higher. Below about 8 many are common phrases.'
           : current === 'messianic'
-            ? 'Messianic prophecies, from the Old Testament verse to its New Testament ' +
-              'fulfilment. The “votes” are the kind: at least 100 keeps Torrey’s prophecies, ' +
-              'at least 50 adds New Testament quotations, lower adds types (foreshadowings).'
+            ? 'The 351 Old Testament prophecies fulfilled in Jesus Christ, each drawn from ' +
+              'the prophecy to its New Testament fulfilment. Click a verse to see the ' +
+              'list’s number and description for each link.'
             : 'Cross references ranked by reader votes at OpenBible.info.'}
       </p>
     </div>

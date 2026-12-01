@@ -99,7 +99,8 @@ function unbalancedBracketVerses(verses: readonly string[]): string[] {
  * match the shape the KJV's Crown-copyright qualification actually has and nothing looser.
  */
 const RECOGNISED_LICENSE =
-  /^(Public domain|CC0 1\.0|CC BY(-SA)? \d\.\d( [A-Z]{2})?)( \([A-Z][\w ]+: [^();]+\))?$/;
+  // The last is the messianic prophecy list, which the site owner added for personal study.
+  /^(All rights reserved, used for personal study|Public domain|CC0 1\.0|CC BY(-SA)? \d\.\d( [A-Z]{2})?)( \([A-Z][\w ]+: [^();]+\))?$/;
 
 /**
  * Hosts a source may be fetched from.

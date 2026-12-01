@@ -52,7 +52,7 @@ import { buildVerseShareRequest } from '../verse-share.ts';
 import { openVerseShare } from './VerseShareDialog.tsx';
 import { useLocalization, type Localization } from '../../../i18n/use-locale.tsx';
 import styles from './PassagePanel.module.css';
-import { messianicLabel } from '../../../cross-references/messianic/labels.ts';
+import { messianicLabels } from '../../../cross-references/messianic/labels.ts';
 import { vizCrossReferenceSource } from '../viz-datasets.ts';
 
 interface PassagePanelProps {
@@ -645,7 +645,7 @@ function ConnectionSection({
           </p>
           {group.connections.map((connection) => {
             const note = landingNote(connection, versification, showSourceVerse);
-            const about = showsMessianic ? messianicLabel(connection.link) : undefined;
+            const about = showsMessianic ? messianicLabels(connection.link) : undefined;
             const reference = formatVerseIndexRange(
               versification,
               books,
@@ -684,11 +684,7 @@ function ConnectionSection({
                       </span>
                     )}
                   </span>
-                  {about && (
-                    <span className={styles.about} data-kind={about.kind}>
-                      {about.labels.join(' · ')}
-                    </span>
-                  )}
+                  {about && <span className={styles.about}>{about.join(' · ')}</span>}
                   <ConnectionText
                     translation={translation}
                     versification={versification}

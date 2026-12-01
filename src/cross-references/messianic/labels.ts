@@ -1,14 +1,9 @@
 import { parseOsisId } from '../../core/bible/verse-ref.ts';
 import { CANONICAL_VERSIFICATION } from '../../core/bible/versification.ts';
 import type { CrossReferenceLink } from '../cross-reference-index.ts';
-import { messianicLinks, type MessianicKind } from './index.ts';
+import { messianicLinks } from './index.ts';
 
-export interface MessianicLabel {
-  readonly kind: MessianicKind;
-  readonly labels: readonly string[];
-}
-
-let byLink: Map<string, MessianicLabel> | undefined;
+let byLink: Map<string, readonly string[]> | undefined;
 
 function keyOf(from: number, targetStart: number, targetEnd: number): string {
   return `${String(from)}:${String(targetStart)}:${String(targetEnd)}`;
@@ -21,13 +16,13 @@ function indexOf(id: string): number {
   return index;
 }
 
-/** What a link of the messianic set is about ("His being born in Bethlehem of Judea"). */
-export function messianicLabel(link: CrossReferenceLink): MessianicLabel | undefined {
+/** What a link of the messianic set is about, as the list describes it ("312. Born in Bethlehem"). */
+export function messianicLabels(link: CrossReferenceLink): readonly string[] | undefined {
   if (!byLink) {
     byLink = new Map();
-    for (const { from, to, kind, labels } of messianicLinks()) {
+    for (const { from, to, labels } of messianicLinks()) {
       const [start = '', end = start] = to.split('-');
-      byLink.set(keyOf(indexOf(from), indexOf(start), indexOf(end)), { kind, labels });
+      byLink.set(keyOf(indexOf(from), indexOf(start), indexOf(end)), labels);
     }
   }
   return byLink.get(keyOf(link.from, link.targetStart, link.targetEnd));

@@ -38,20 +38,16 @@ const CROSS_REFERENCE_SOURCES: Readonly<
     id: 'messianic',
     name: 'Messianic prophecies fulfilled',
     description:
-      'Old Testament prophecies of the Messiah drawn to their New Testament fulfilment: ' +
-      'Torrey’s “Prophecies Respecting Christ” (1897), the places where the New Testament ' +
-      'itself quotes the Old as fulfilled in Jesus, and Torrey’s “Types of Christ”. The ' +
-      'strength (shown as votes) is the kind: 100 Torrey’s prophecies, 50 quotations, 20 types.',
+      'The list “351 Old Testament Prophecies Fulfilled in Jesus Christ”, drawn from each ' +
+      'prophecy to its New Testament fulfilment, with the list’s own description of each.',
     license: {
-      name: 'Public domain',
-      url: 'https://www.ccel.org/ccel/torrey/ttt',
-      publicDomain: true,
+      name: 'All rights reserved, used for personal study',
+      url: 'https://www.ucg.org/',
     },
     attribution:
-      'Prophecies and types from R. A. Torrey, The New Topical Textbook (1897, public domain), ' +
-      'via the Christian Classics Ethereal Library; New Testament quotations compiled for this ' +
-      'fork. References only.',
-    homepage: 'https://www.ccel.org/ccel/torrey/ttt',
+      '“351 Old Testament Prophecies Fulfilled in Jesus Christ” (2021; author per the PDF: ' +
+      'David Webb), included for the site owner’s personal study. References only.',
+    homepage: 'https://www.ucg.org/',
     versification: 'kjv',
     enabledByDefault: false,
   },

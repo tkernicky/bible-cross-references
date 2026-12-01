@@ -45,11 +45,7 @@ export function Credits({ translation, inspiration }: CreditsProps) {
       {vizCrossReferenceSource().id === 'messianic' && (
         <>
           <span className={styles.detail}>{t('credits.links')} </span>
-          prophecies from{' '}
-          <a href="https://www.ccel.org/ccel/torrey/ttt" target="_blank" rel="noreferrer">
-            Torrey’s New Topical Textbook
-          </a>{' '}
-          (public domain)
+          “351 Old Testament Prophecies Fulfilled in Jesus Christ” (personal study)
         </>
       )}
       {/* The messianic set is built without OpenBible's links, so it does not credit them. */}

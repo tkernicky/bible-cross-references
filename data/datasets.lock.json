@@ -1,10 +1,10 @@
 {
   "data/cross-references/messianic.json": {
-    "sha256": "e7e78df48445f02e88da40d2b357d60ffa4a1226a835ef263838e8e7fdddf18e",
-    "bytes": 129801,
+    "sha256": "509b36d2819dc20b871e365396d88ac7edf2049a6761ab629d8224610f9e3c72",
+    "bytes": 126508,
     "shape": {
-      "links": 502,
-      "sourceRows": 502
+      "links": 617,
+      "sourceRows": 617
     }
   },
   "data/cross-references/openbible.json": {
