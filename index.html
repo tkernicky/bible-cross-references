@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Title and description only: the build plugins in vite/ add the rest of the head (icons,
+         canonical URL, Open Graph and Twitter cards, structured data). -->
+    <meta
+      name="description"
+      content="Explore all 344,799 Bible cross-references: every verse on one line with its links as arcs, and every chapter with threads to where its verses connect."
+    />
+    <title>Bible Cross-References</title>
+    <script type="module" crossorigin src="/bible-cross-references/assets/rolldown-runtime-CbXtAM7H.js"></script>
+    <script type="module" crossorigin src="/bible-cross-references/assets/react-DjX0U0Iu.js"></script>
+    <script type="module" crossorigin src="/bible-cross-references/assets/SiteFooter-BIcWo7q2.js"></script>
+    <script type="module" crossorigin src="/bible-cross-references/assets/main-OiJXeDJt.js"></script>
+    <link rel="icon" href="/bible-cross-references/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/bible-cross-references/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/bible-cross-references/apple-touch-icon.png">
+    <meta name="theme-color" content="#0d0d0d">
+    <script>if (!navigator.serviceWorker?.controller) {
+  const plan = {"shared":"/bible-cross-references/data/cross-references/openbible.json","byTranslation":{"bsb":"/bible-cross-references/data/translations/bsb.json","blivre":"/bible-cross-references/data/translations/blivre.json"},"byLocale":{"en":"/bible-cross-references/data/translations/bsb.json","pt":"/bible-cross-references/data/translations/blivre.json","de":"/bible-cross-references/data/translations/bsb.json","it":"/bible-cross-references/data/translations/bsb.json","es":"/bible-cross-references/data/translations/bsb.json","uk":"/bible-cross-references/data/translations/bsb.json"},"fallback":"/bible-cross-references/data/translations/bsb.json","localeKey":"bible-cross-references:locale","translationKey":"bible-cross-references:translation","pageLocale":null};
+  const read = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
+  const pick = (map, key) => (key !== null && Object.keys(map).includes(key) ? map[key] : null);
+  const params = new URL(location.href).searchParams;
+  const lang =
+    plan.pageLocale !== null
+      ? plan.pageLocale
+      : pick(plan.byLocale, params.get("lang")) !== null
+        ? params.get("lang")
+        : pick(plan.byLocale, read(plan.localeKey)) !== null
+          ? read(plan.localeKey)
+          : (navigator.languages || [])
+              .map((tag) => String(tag).toLowerCase().split("-")[0])
+              .find((tag) => Object.keys(plan.byLocale).includes(tag)) ?? null;
+  const text =
+    pick(plan.byTranslation, params.get("t")) ??
+    pick(plan.byTranslation, read(plan.translationKey)) ??
+    pick(plan.byLocale, lang) ??
+    plan.fallback;
+  for (const href of [plan.shared, text]) {
+    const link = document.createElement("link");
+    link.rel = "preload"; link.as = "fetch"; link.crossOrigin = "anonymous";
+    link.href = href; document.head.append(link);
+  }
+}</script>
+    <link rel="canonical" href="https://trekhleb.dev/bible-cross-references/">
+    <link rel="alternate" hreflang="en" href="https://trekhleb.dev/bible-cross-references/">
+    <link rel="alternate" hreflang="x-default" href="https://trekhleb.dev/bible-cross-references/">
+    <link rel="alternate" hreflang="de" href="https://trekhleb.dev/bible-cross-references/de/">
+    <link rel="alternate" hreflang="es" href="https://trekhleb.dev/bible-cross-references/es/">
+    <link rel="alternate" hreflang="it" href="https://trekhleb.dev/bible-cross-references/it/">
+    <link rel="alternate" hreflang="pt" href="https://trekhleb.dev/bible-cross-references/pt/">
+    <link rel="alternate" hreflang="uk" href="https://trekhleb.dev/bible-cross-references/uk/">
+    <meta name="author" content="Oleksii Trekhleb">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Cross-References">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Bible Cross-References">
+    <meta property="og:description" content="Explore all 344,799 Bible cross-references: every verse on one line with its links as arcs, and every chapter with threads to where its verses connect.">
+    <meta property="og:url" content="https://trekhleb.dev/bible-cross-references/">
+    <meta property="og:image" content="https://trekhleb.dev/bible-cross-references/social-preview.jpg">
+    <meta property="og:image:width" content="2400">
+    <meta property="og:image:height" content="1260">
+    <meta property="og:image:alt" content="Arcs connecting the verses of the Bible, from Genesis to Revelation, colored by genre">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@Trekhleb">
+    <meta name="twitter:title" content="Bible Cross-References">
+    <meta name="twitter:description" content="Explore all 344,799 Bible cross-references: every verse on one line with its links as arcs, and every chapter with threads to where its verses connect.">
+    <meta name="twitter:image" content="https://trekhleb.dev/bible-cross-references/social-preview.jpg">
+    <meta name="twitter:image:alt" content="Arcs connecting the verses of the Bible, from Genesis to Revelation, colored by genre">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Bible Cross-References","url":"https://trekhleb.dev/bible-cross-references/","description":"Explore all 344,799 Bible cross-references: every verse on one line with its links as arcs, and every chapter with threads to where its verses connect.","image":"https://trekhleb.dev/bible-cross-references/social-preview.jpg","applicationCategory":"ReferenceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and WebGL 2","isAccessibleForFree":true,"inLanguage":"en","author":{"@type":"Person","name":"Oleksii Trekhleb","url":"https://trekhleb.dev"}}</script>
+    <link rel="manifest" href="/bible-cross-references/manifest.webmanifest">
+    <script>if (location.origin === "https://trekhleb.dev") {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', "G-YJ73BX984Z");
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = "https://www.googletagmanager.com/gtag/js?id=G-YJ73BX984Z";
+  document.head.append(script);
+}</script>
+    <meta name="color-scheme" content="dark">
+    <style>html{background:#0d0d0d;color-scheme:dark}
+body{margin:0}
+.first-frame{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;color:#ecebe6;font:500 19px/1.3 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif}
+.first-frame svg{width:76px;height:76px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.first-frame .arc{stroke-dasharray:1;animation:first-frame-draw 2s ease-in-out infinite}
+.first-frame .arc+.arc{animation-delay:.3s}
+@keyframes first-frame-draw{0%{stroke-dashoffset:1}45%,65%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@media (prefers-reduced-motion:reduce){.first-frame .arc{animation:none}}
+noscript{position:fixed;inset-inline:0;bottom:32px;padding:0 24px;color:#9a9890;font:14px/1.5 system-ui,sans-serif;text-align:center}</style>
+  </head>
+  <body>
+    <div id="root"><div class="first-frame"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="arc" pathLength="1" d="M3.5 18.5a9.5 9.5 0 0 1 19 0"/><path class="arc" pathLength="1" d="M13 18.5a7.75 7.75 0 0 1 15.5 0"/><path d="M3 23h26"/></svg>Bible Cross-References</div></div>
+    <noscript><h1>Bible Cross-References</h1><p>Explore all 344,799 Bible cross-references: every verse on one line with its links as arcs, and every chapter with threads to where its verses connect.</p><p>Bible Cross-References draws the 344,799 cross-references between the verses of the Bible. It needs JavaScript to run.</p><ul><li><a href="https://trekhleb.dev/bible-cross-references/threads/">Threads · Bible Cross-References</a></li><li><a href="https://trekhleb.dev/bible-cross-references/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="https://trekhleb.dev/bible-cross-references/es/" hreflang="es" lang="es">Español</a></li><li><a href="https://trekhleb.dev/bible-cross-references/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="https://trekhleb.dev/bible-cross-references/pt/" hreflang="pt" lang="pt-BR">Português</a></li><li><a href="https://trekhleb.dev/bible-cross-references/uk/" hreflang="uk" lang="uk">Українська</a></li></ul></noscript>
+    <link rel="stylesheet" crossorigin href="/bible-cross-references/assets/SiteFooter-Duuzw0om.css">
+  <link rel="stylesheet" crossorigin href="/bible-cross-references/assets/main-PGwpRLCT.css">
+</body>
+</html>
