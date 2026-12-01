@@ -128,6 +128,22 @@ const CROSS_REFERENCE_BUILDERS: Readonly<Record<CrossReferenceSourceId, DatasetB
       };
     },
   },
+  messianic: {
+    outputPath: crossReferencesDatasetPath('messianic'),
+    build: async (readSource) => {
+      // Written from src/cross-references/messianic/ by scripts/data/messianic/write-tsv.ts, in
+      // OpenBible's layout, so the same importer validates every verse against KJV numbering.
+      const { source, content } = await readSource('messianic');
+      const file = importOpenBibleCrossReferences(content.toString('utf8'), provenanceOf(source));
+      const manifest = getCrossReferenceSourceManifest('messianic');
+      return {
+        ...file,
+        sourceId: 'messianic',
+        license: manifest.license,
+        attribution: manifest.attribution,
+      };
+    },
+  },
 };
 
 /**

@@ -34,6 +34,27 @@ const CROSS_REFERENCE_SOURCES: Readonly<
     versification: 'kjv',
     enabledByDefault: false,
   },
+  messianic: {
+    id: 'messianic',
+    name: 'Messianic prophecies fulfilled',
+    description:
+      'Old Testament prophecies of the Messiah drawn to their New Testament fulfilment: ' +
+      'Torrey’s “Prophecies Respecting Christ” (1897), the places where the New Testament ' +
+      'itself quotes the Old as fulfilled in Jesus, and Torrey’s “Types of Christ”. The ' +
+      'strength (shown as votes) is the kind: 100 Torrey’s prophecies, 50 quotations, 20 types.',
+    license: {
+      name: 'Public domain',
+      url: 'https://www.ccel.org/ccel/torrey/ttt',
+      publicDomain: true,
+    },
+    attribution:
+      'Prophecies and types from R. A. Torrey, The New Topical Textbook (1897, public domain), ' +
+      'via the Christian Classics Ethereal Library; New Testament quotations compiled for this ' +
+      'fork. References only.',
+    homepage: 'https://www.ccel.org/ccel/torrey/ttt',
+    versification: 'kjv',
+    enabledByDefault: false,
+  },
 };
 
 export const CROSS_REFERENCE_SOURCE_MANIFESTS: readonly CrossReferenceSourceManifest[] =

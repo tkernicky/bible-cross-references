@@ -1,4 +1,12 @@
 {
+  "data/cross-references/messianic.json": {
+    "sha256": "e7e78df48445f02e88da40d2b357d60ffa4a1226a835ef263838e8e7fdddf18e",
+    "bytes": 129801,
+    "shape": {
+      "links": 502,
+      "sourceRows": 502
+    }
+  },
   "data/cross-references/openbible.json": {
     "sha256": "0131880bb30d6d902080e9c3c4a78352b845c57fa360bf7c1e979e463967fb68",
     "bytes": 4919573,
@@ -8,8 +16,8 @@
     }
   },
   "data/cross-references/septuagint.json": {
-    "sha256": "cc732e9ed06e85889dbe2c1d24b982c11120fa616769c09dcef32fcf693effd3",
-    "bytes": 232416,
+    "sha256": "8d2b139025204b8d42708543cb96e64010d0cb7af2ae8c845c9d87619e559203",
+    "bytes": 232473,
     "shape": {
       "links": 6050,
       "sourceRows": 6050

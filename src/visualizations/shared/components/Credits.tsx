@@ -42,20 +42,39 @@ export function Credits({ translation, inspiration }: CreditsProps) {
           ) and the SBL Greek New Testament ·{' '}
         </>
       )}
-      <span className={styles.detail}>{t('credits.links')} </span>
-      <a href="https://www.openbible.info/labs/cross-references/" target="_blank" rel="noreferrer">
-        OpenBible.info
-      </a>{' '}
-      (
-      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">
-        CC BY 4.0
-      </a>
-      <span className={styles.wide}>{t('credits.fromTsk')}</span>
-      <span className={styles.detail}>
-        {t('credits.reindexed')}
-        <span className={styles.wide}>{t('credits.toKjv')}</span>
-      </span>
-      )
+      {vizCrossReferenceSource().id === 'messianic' && (
+        <>
+          <span className={styles.detail}>{t('credits.links')} </span>
+          prophecies from{' '}
+          <a href="https://www.ccel.org/ccel/torrey/ttt" target="_blank" rel="noreferrer">
+            Torrey’s New Topical Textbook
+          </a>{' '}
+          (public domain)
+        </>
+      )}
+      {/* The messianic set is built without OpenBible's links, so it does not credit them. */}
+      {vizCrossReferenceSource().id !== 'messianic' && (
+        <>
+          <span className={styles.detail}>{t('credits.links')} </span>
+          <a
+            href="https://www.openbible.info/labs/cross-references/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            OpenBible.info
+          </a>{' '}
+          (
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">
+            CC BY 4.0
+          </a>
+          <span className={styles.wide}>{t('credits.fromTsk')}</span>
+          <span className={styles.detail}>
+            {t('credits.reindexed')}
+            <span className={styles.wide}>{t('credits.toKjv')}</span>
+          </span>
+          )
+        </>
+      )}
       {/* A public-domain text is credited as a courtesy, and a narrow screen may drop it; one
           under a licence names that licence wherever it is distributed, this page included. */}
       <span className={styles.text} data-optional={translation.license.publicDomain === true}>

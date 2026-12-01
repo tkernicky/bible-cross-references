@@ -226,16 +226,44 @@ and Facebook, so both are worth drawing before any of this is promoted.
 
 The app is built on openly licensed datasets only:
 
-| Dataset          | Source                                                                                                                                | License                                                                                        |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Bible text       | [Berean Standard Bible](https://berean.bible/) (BSB), the default                                                                     | [Public domain](https://berean.bible/terms.htm)                                                |
-| Bible text       | [King James Version](https://ebible.org/Scriptures/details.php?id=eng-kjv2006) (KJV), the 1769 text, from eBible.org                  | [Public domain](https://ebible.org/Scriptures/details.php?id=eng-kjv2006) (see the note below) |
-| Bible text       | [Bíblia Livre](https://sites.google.com/site/biblialivre/) (BLIVRE), Brazilian Portuguese, Textus Receptus edition                    | [CC BY 3.0 BR](https://creativecommons.org/licenses/by/3.0/br/)                                |
-| Bible text       | [Lutherbibel 1912](https://ebible.org/Scriptures/details.php?id=deu1912) (LUT), German, from eBible.org                               | [Public domain](https://ebible.org/Scriptures/details.php?id=deu1912)                          |
-| Bible text       | [Riveduta 1927](https://ebible.org/Scriptures/details.php?id=ita1927) (RIV), Italian, the revision made under Giovanni Luzzi          | [Public domain](https://ebible.org/Scriptures/details.php?id=ita1927)                          |
-| Bible text       | [Versión Biblia Libre](https://ebible.org/Scriptures/details.php?id=spavbl) (VBL), Spanish                                            | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)                                |
-| Cross-references | [OpenBible.info](https://www.openbible.info/labs/cross-references/), largely from the public-domain _Treasury of Scripture Knowledge_ | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                                      |
-| Original words   | [STEPBible](https://github.com/STEPBible/STEPBible-Data) (TAHOT, TAGNT and their lexicons), from Tyndale House, Cambridge             | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                                      |
+| Dataset              | Source                                                                                                                                                  | License                                                                                        |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Bible text           | [Berean Standard Bible](https://berean.bible/) (BSB), the default                                                                                       | [Public domain](https://berean.bible/terms.htm)                                                |
+| Bible text           | [King James Version](https://ebible.org/Scriptures/details.php?id=eng-kjv2006) (KJV), the 1769 text, from eBible.org                                    | [Public domain](https://ebible.org/Scriptures/details.php?id=eng-kjv2006) (see the note below) |
+| Bible text           | [Bíblia Livre](https://sites.google.com/site/biblialivre/) (BLIVRE), Brazilian Portuguese, Textus Receptus edition                                      | [CC BY 3.0 BR](https://creativecommons.org/licenses/by/3.0/br/)                                |
+| Bible text           | [Lutherbibel 1912](https://ebible.org/Scriptures/details.php?id=deu1912) (LUT), German, from eBible.org                                                 | [Public domain](https://ebible.org/Scriptures/details.php?id=deu1912)                          |
+| Bible text           | [Riveduta 1927](https://ebible.org/Scriptures/details.php?id=ita1927) (RIV), Italian, the revision made under Giovanni Luzzi                            | [Public domain](https://ebible.org/Scriptures/details.php?id=ita1927)                          |
+| Bible text           | [Versión Biblia Libre](https://ebible.org/Scriptures/details.php?id=spavbl) (VBL), Spanish                                                              | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)                                |
+| Cross-references     | [OpenBible.info](https://www.openbible.info/labs/cross-references/), largely from the public-domain _Treasury of Scripture Knowledge_                   | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                                      |
+| Original words       | [STEPBible](https://github.com/STEPBible/STEPBible-Data) (TAHOT, TAGNT and their lexicons), from Tyndale House, Cambridge                               | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                                      |
+| Messianic prophecies | R. A. Torrey, [_The New Topical Textbook_](https://www.ccel.org/ccel/torrey/ttt) (1897), via CCEL, plus New Testament quotations compiled for this fork | Public domain                                                                                  |
+
+### Messianic prophecies
+
+Choose **Messianic prophecies fulfilled** under _Filters → Links_ to draw an arc from each Old
+Testament prophecy to the place the New Testament records it fulfilled. The side panel names
+what each link is about (“His being born in Bethlehem of Judea”). The set has 172 entries and
+draws 502 arcs:
+
+- **65 prophecies** from Torrey’s “Prophecies Respecting Christ”, each a line of Old Testament
+  references followed by Torrey’s own “Fulfilled.” line (strength 100).
+- **67 New Testament quotations** compiled for this fork: places where the New Testament quotes
+  or cites the Old as fulfilled in, or spoken of, Jesus, beyond the pairs Torrey already gives
+  (strength 50).
+- **40 types** from Torrey’s “Types of Christ”, people, objects and rites read as foreshadowing
+  him (strength 20). Five of Torrey’s 45 have no arc to draw, because they cite only one
+  testament.
+
+The strength sits where the other link sets keep votes, so the vote filter doubles as a kind
+filter: at least 100 shows Torrey’s prophecies alone, at least 50 adds the quotations. Popular
+lists of “300” or “600+” prophecies are copyrighted compilations that count typology, repeated
+verses and sub-points separately; they are not used here.
+
+Each Old Testament verse of a prophecy gets its own arc, and New Testament ranges stay ranges.
+One correction is made to CCEL’s transcription of Torrey (`Mt 1:17,21` for `Mt 12:17,21`),
+explained in `src/cross-references/messianic/index.ts`. Torrey’s topics are extracted by
+`scripts/data/messianic/extract-torrey.ts`; `scripts/data/messianic/write-tsv.ts` writes the
+pinned `data/raw/messianic-prophecies.tsv` that the build reads.
 
 A note on the KJV: it is public domain in the United States and most of the world, but in the
 United Kingdom letters patent that do not expire reserve the right to **print** it, and to import

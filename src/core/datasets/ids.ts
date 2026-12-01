@@ -15,7 +15,7 @@ export const TRANSLATION_IDS = [
 ] as const;
 export type TranslationId = (typeof TRANSLATION_IDS)[number];
 
-export const CROSS_REFERENCE_SOURCE_IDS = ['openbible', 'septuagint'] as const;
+export const CROSS_REFERENCE_SOURCE_IDS = ['openbible', 'septuagint', 'messianic'] as const;
 export type CrossReferenceSourceId = (typeof CROSS_REFERENCE_SOURCE_IDS)[number];
 
 export const WORD_SOURCE_IDS = ['stepbible'] as const;

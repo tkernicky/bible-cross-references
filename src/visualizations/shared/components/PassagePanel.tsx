@@ -52,6 +52,8 @@ import { buildVerseShareRequest } from '../verse-share.ts';
 import { openVerseShare } from './VerseShareDialog.tsx';
 import { useLocalization, type Localization } from '../../../i18n/use-locale.tsx';
 import styles from './PassagePanel.module.css';
+import { messianicLabel } from '../../../cross-references/messianic/labels.ts';
+import { vizCrossReferenceSource } from '../viz-datasets.ts';
 
 interface PassagePanelProps {
   readonly data: VizData;
@@ -616,6 +618,8 @@ function ConnectionSection({
   const [limit, setLimit] = useState(INITIAL_ITEMS);
   const { versification, translation } = data;
   const visible = connections.slice(0, limit);
+  // The messianic set says what each link is about, so the list shows it with the passage.
+  const showsMessianic = vizCrossReferenceSource().id === 'messianic';
   return (
     <PanelSection
       id={id}
@@ -641,6 +645,7 @@ function ConnectionSection({
           </p>
           {group.connections.map((connection) => {
             const note = landingNote(connection, versification, showSourceVerse);
+            const about = showsMessianic ? messianicLabel(connection.link) : undefined;
             const reference = formatVerseIndexRange(
               versification,
               books,
@@ -679,6 +684,11 @@ function ConnectionSection({
                       </span>
                     )}
                   </span>
+                  {about && (
+                    <span className={styles.about} data-kind={about.kind}>
+                      {about.labels.join(' · ')}
+                    </span>
+                  )}
                   <ConnectionText
                     translation={translation}
                     versification={versification}
