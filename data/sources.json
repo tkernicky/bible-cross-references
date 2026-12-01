@@ -157,12 +157,22 @@
     {
       "id": "septuagint",
       "description": "Septuagint shared-Greek links in OpenBible's TSV layout, computed for this fork",
-      "url": "https://example.invalid/septuagint-links.tsv",
+      "url": "https://raw.githubusercontent.com/tkernicky/bible-cross-references/main/data/raw/septuagint-links.tsv",
       "fileName": "septuagint-links.tsv",
       "sha256": "21d2211262c8171cbcd3a2b5bbbec33ecf9d3cf235ed922080a970aaa435ae1d",
       "retrievedAt": "2026-12-01",
       "license": "CC BY-SA 4.0",
       "homepage": "https://github.com/nathans/lxx-swete"
+    },
+    {
+      "id": "messianic",
+      "description": "351 Old Testament prophecies fulfilled in Jesus Christ, in OpenBible's TSV layout, written from src/cross-references/messianic/ for this fork",
+      "url": "https://raw.githubusercontent.com/tkernicky/bible-cross-references/main/data/raw/messianic-prophecies.tsv",
+      "fileName": "messianic-prophecies.tsv",
+      "sha256": "32479700bd8aaabb31f0bd31bdce48f3eef384521366b298b8dbdba70b2b9828",
+      "retrievedAt": "2026-12-01",
+      "license": "All rights reserved, used for personal study",
+      "homepage": "https://www.ucg.org/"
     }
   ]
 }

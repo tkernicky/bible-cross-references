@@ -99,7 +99,8 @@ function unbalancedBracketVerses(verses: readonly string[]): string[] {
  * match the shape the KJV's Crown-copyright qualification actually has and nothing looser.
  */
 const RECOGNISED_LICENSE =
-  /^(Public domain|CC0 1\.0|CC BY(-SA)? \d\.\d( [A-Z]{2})?)( \([A-Z][\w ]+: [^();]+\))?$/;
+  // The last is the messianic prophecy list, which the site owner added for personal study.
+  /^(All rights reserved, used for personal study|Public domain|CC0 1\.0|CC BY(-SA)? \d\.\d( [A-Z]{2})?)( \([A-Z][\w ]+: [^();]+\))?$/;
 
 /**
  * Hosts a source may be fetched from.
@@ -114,6 +115,8 @@ const UPSTREAM_HOSTS: readonly string[] = [
   'https://a.openbible.info/',
   'https://raw.githubusercontent.com/STEPBible/STEPBible-Data/',
   'https://github.com/blivre/BibliaLivre/releases/',
+  // Link sets computed for this fork, committed in data/raw/ and served from the repository.
+  'https://raw.githubusercontent.com/tkernicky/bible-cross-references/main/data/raw/',
 ];
 
 /** One line per verse of the whole canon, which is what every importer insists on. */
@@ -170,6 +173,8 @@ const CONTENT: Readonly<Record<string, string | Uint8Array>> = {
       'From Verse\tTo Verse\tVotes\t# CC-BY 2026-01-01\nGen.1.1\tJohn.1.1\t5',
     ),
   }),
+  septuagint: 'From Verse\tTo Verse\tVotes\t# Septuagint, built 2026-12-01\nPs.2.7\tActs.13.33\t9',
+  messianic: 'From Verse\tTo Verse\tVotes\t# Messianic, built 2026-12-01\nMic.5.2\tMatt.2.6\t100',
   'stepbible-tagnt-mat-jhn': 'Mat.1.1#01=NKO\tx\ty\tG0976=N-NSF\tz',
   'stepbible-tagnt-act-rev': '',
   'stepbible-tahot-gen-deu': 'Gen.1.1#01=L\tx\ty\tz\t{H7225G}\tHNcfsa',
@@ -241,6 +246,8 @@ const PINS_READ: Readonly<Record<string, readonly string[]>> = {
   'data/translations/riveduta1927.json': ['riveduta1927'],
   'data/translations/vbl.json': ['vbl'],
   'data/cross-references/openbible.json': ['openbible'],
+  'data/cross-references/septuagint.json': ['septuagint'],
+  'data/cross-references/messianic.json': ['messianic'],
   // Six files of words and two lexicons. The first stands for the set in the dataset's
   // provenance, and the rest are listed beside it in data/sources.json.
   'data/words/stepbible.json': [
@@ -265,6 +272,8 @@ describe('DATASET_BUILDERS', () => {
       'data/translations/riveduta1927.json',
       'data/translations/vbl.json',
       'data/cross-references/openbible.json',
+      'data/cross-references/septuagint.json',
+      'data/cross-references/messianic.json',
       'data/words/stepbible.json',
     ]);
   });

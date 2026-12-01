@@ -39,7 +39,11 @@ function LinkSourceChoice() {
         {current === 'septuagint'
           ? 'Shared Greek: the “votes” are a strength score, longer and rarer shared wording ' +
             'scoring higher. Below about 8 many are common phrases.'
-          : 'Cross references ranked by reader votes at OpenBible.info.'}
+          : current === 'messianic'
+            ? 'The 351 Old Testament prophecies fulfilled in Jesus Christ, each drawn from ' +
+              'the prophecy to its New Testament fulfilment. Click a verse to see the ' +
+              'list’s number and description for each link.'
+            : 'Cross references ranked by reader votes at OpenBible.info.'}
       </p>
     </div>
   );

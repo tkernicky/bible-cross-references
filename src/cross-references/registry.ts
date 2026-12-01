@@ -34,6 +34,23 @@ const CROSS_REFERENCE_SOURCES: Readonly<
     versification: 'kjv',
     enabledByDefault: false,
   },
+  messianic: {
+    id: 'messianic',
+    name: 'Messianic prophecies fulfilled',
+    description:
+      'The list “351 Old Testament Prophecies Fulfilled in Jesus Christ”, drawn from each ' +
+      'prophecy to its New Testament fulfilment, with the list’s own description of each.',
+    license: {
+      name: 'All rights reserved, used for personal study',
+      url: 'https://www.ucg.org/',
+    },
+    attribution:
+      '“351 Old Testament Prophecies Fulfilled in Jesus Christ” (2021; author per the PDF: ' +
+      'David Webb), included for the site owner’s personal study. References only.',
+    homepage: 'https://www.ucg.org/',
+    versification: 'kjv',
+    enabledByDefault: false,
+  },
 };
 
 export const CROSS_REFERENCE_SOURCE_MANIFESTS: readonly CrossReferenceSourceManifest[] =
